@@ -38,7 +38,7 @@ import (
     "fmt"
     "net/http"
 
-    "[github.com/FilipeJohansson/gosocket](https://github.com/FilipeJohansson/gosocket)"
+    "github.com/FilipeJohansson/gosocket"
 )
 
 func main() {
