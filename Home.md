@@ -24,7 +24,7 @@ Welcome to the official Wiki for the **GoSocket** project! This documentation wi
 ### Installation
 
 ```sh
-go get [github.com/FilipeJohansson/gosocket](https://github.com/FilipeJohansson/gosocket)
+go get github.com/FilipeJohansson/gosocket
 ```
 
 ### Basic Example
